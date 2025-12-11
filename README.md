@@ -123,5 +123,3 @@ The dataset contains the following key columns:
 * Clear performance evaluation
 * ROC Curve for model interpretation
 * New patient prediction
-* Perfect for GitHub portfolios and ML learning
-
